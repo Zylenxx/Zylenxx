@@ -1,6 +1,3 @@
-
-## Introduction | 06/02/2022 
-
 Greetings. Im Zylenxx, formerly known as Centroid.
 Im a 20 yo. producer from Germany who recently has (re-)started coding in GLUA within Gmod.
 
