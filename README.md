@@ -17,3 +17,6 @@ Special notes:
   > Zylenxx#0485
 
 Enjoy looking through my stuff!
+
+
+[![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=zylenxx&show_icons=true&bg_color=0,0c0c10,000000&border_radius=0&hide_border=true)](https://github.com/anuraghazra/github-readme-stats)
